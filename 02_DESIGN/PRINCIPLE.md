@@ -52,15 +52,9 @@ Information like AI-generated practice or confirmation message need not be shown
 
 Spacing must reflect readability. Do not add spacing r use wide spacing if it is not necessary. Make sure the spacing is consistent everywhere.
 
+Preserve the function and current product content, for each button or features must serve mutually exclusive and collectively exhaustive.
 
+Avoid adding design features like: gradients, glowing, glassmorphism, excessive rounding, or random accent colors.
 
-
-
-
-
-
-
-
-
-
+All features must serve consumers user experience and follow functionality. Design follow functions.
 
