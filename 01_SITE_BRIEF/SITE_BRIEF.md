@@ -15,9 +15,3 @@ Students in the Marketing Area.
 | Exam | Make questions, answer them, review the score |
 | Artifacts | Open diagrams, quizzes, cheatsheets and saved items |
 | Profile | Edit personal data and log out |
-
-## Not in this version
-- Real accounts and passwords
-- A real AI model
-- A server or database
-- Real Blackboard sync
