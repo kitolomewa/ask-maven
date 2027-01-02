@@ -3,8 +3,6 @@
 Ask Maven is an AI study space for Marketing students at CUHK-Shenzhen.
 This repository will tell the AI agents how the site looks and how it behaves.
 
-**Status:** Front-end prototype. Data, login, chat replies and help messages are simulated.
-
 ## Read the skills and direction in this order:
 1. [Site brief](01_SITE_BRIEF/SITE_BRIEF.md): purpose and scope
 2. [Changes](01_SITE_BRIEF/CHANGELOG.md): what changed and which rule is current
