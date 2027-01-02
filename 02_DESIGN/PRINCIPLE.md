@@ -1,0 +1,66 @@
+# Design Principle
+
+For all design to fix current site, all must follow this principle:
+
+Only use two type of fonts: DM Sans and Source Serif Pro. These two fonts are commercially free to use.
+
+Font size must follow the hierarchy of Title, Heading, and Body, following the golden ratio principle (1:1.618).
+
+Only one differentiation element should be used. For example: Do not use color line beside the text or any boxes. Use bold typeface instead to highlight differences. 
+
+Use as least amount of text as possible. Use at least amount of design features (boxes, sections, etc.) as possible. No overlapping features or button behavior.
+
+Button behavior must be predictable and behave as expected. For example: The logo button will redirect the site to home screen. 
+
+Do not explain the icons. Icons are self-explanatory. For example: Plus icons mean add new chat, do not add explanation like new chat. 
+
+Remove unwanted features: Graphs, WeChat, and Guide. Graphs are not used and can be added into Artifacts. WeChat should be cconnected outside the course, and not commonly used. Guide is not necessary, as we hope users will explore features on their own. Features should be self explanatory and intuitive enough so that guides are not required.
+
+Course name should be big enough to distinguish, since each page respects or each course.
+
+Use color responsibly, do not use different colors unless they highlight the functions. Colors should follow the color palette. Green and yellow is associated with learning.
+
+For chat response, after the response, do not add prompt like simplify, quiz, or diagram. Mention three icons that is similar to what other AI use, that can help the user use it intuitively.
+
+For exam features, no need to explain every single text or header. Always consider that users are smart enough to discover the features. Do not overexplain what is the text or button behaves. Do not overshare unnecessary information to the users (how many questions we have in the question banks).
+
+Loading or working messages did not need to be long. Just use one word that is not commonly used 
+Cogitating...
+Developing...
+Ruminating...
+Contemplating...
+Deliberating...
+Reasoning...
+Processing...
+Analysing...
+Synthesising...
+Exploring...
+Investigating...
+Reflecting...
+Formulating...
+Evaluating...
+Computing...
+Connecting...
+Conceptualising...
+Deciphering...
+Refining...
+Elaborating...
+etc. 
+Do not show your working or the problem.
+
+Information like AI-generated practice or confirmation message need not be shown, since users already know that this questions is AI generated. 
+
+Spacing must reflect readability. Do not add spacing r use wide spacing if it is not necessary. Make sure the spacing is consistent everywhere.
+
+
+
+
+
+
+
+
+
+
+
+
+
