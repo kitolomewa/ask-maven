@@ -13,12 +13,17 @@ This repository consists of skills and guides to guide AI agents fix the current
 6. Current site design may not be intuitive to use and has low appealing on the landing page.
 7. Current features may overlapped with each other (exam and practice).
 
-## Read the skills and direction in this order:
-1. [Site brief](01_SITE_BRIEF/SITE_BRIEF.md): explained the site purpose and scope
-2. [Changes](01_SITE_BRIEF/CHANGELOG.md): emphasize on which features was previously changed to match better readability
-3. [Pages and redirects](03_PAGEFLOWS/PAGES.md): the behavior of the user experience and each button behavior
-4. Features: [Chat, files, artifacts](04_FEATURES/CHAT_FILES_ARTIFACTS.md), [Exam](04_FEATURES/EXAM.md), [Home, profile, help](04_FEATURES/HOME_PROFILE_HELP.md), [Legal text](04_FEATURES/LEGAL_TEXT.md)
-5. [Design](02_DESIGN/DESIGN_LAYOUT.md)
-6. [Technical guide](05_TECHNICAL/TECHNICAL.md)
-7. [Test checklist](06_TEST/ACCEPTANCE.md) and [HTML caveat](06_TEST/CAVEAT.md)
-8. [Pictures, icons and palette](08_ASSETS/README.md)
+This designed skills and directions will help fix users pain points by applying the design principles to optimize utility and functionality.
+
+## Follow these steps:
+1. Access the ask-maven.com.
+2. [Site brief](01_SITE_BRIEF/SITE_BRIEF.md): will explain the site purpose and scope
+3. Follow the [design principle](02_DESIGN/PRINCIPLE.md).
+4. [Changes](01_SITE_BRIEF/CHANGELOG.md): emphasize on which features was previously changed to match better readability
+5. [Pages and redirects](03_PAGEFLOWS/PAGES.md): the behavior of the user experience and each button behavior
+6. Features: [Chat, files, artifacts](04_FEATURES/CHAT_FILES_ARTIFACTS.md), [Exam](04_FEATURES/EXAM.md), [Home, profile, help](04_FEATURES/HOME_PROFILE_HELP.md), [Legal text](04_FEATURES/LEGAL_TEXT.md)
+7. To see the layout, follow [design layout](02_DESIGN/DESIGN_LAYOUT.md)
+8. [Technical guide](05_TECHNICAL/TECHNICAL.md)
+9. [Pictures, icons and palette](08_ASSETS/README.md)
+10. Test the design with [test checklist](06_TEST/ACCEPTANCE.md) and aware with [HTML caveat](06_TEST/CAVEAT.md)
+11. Recheck with the [design principle](02_DESIGN/PRINCIPLE.md)
