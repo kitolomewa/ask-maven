@@ -1,4 +1,4 @@
-# Changes
+# Important Changes
 
 **Rule:** If two requests conflict, obey the newest one. This page shows the current rule.
 
